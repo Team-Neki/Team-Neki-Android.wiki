@@ -10,7 +10,7 @@
 `<type>/#<issueNumber>-<short-description>`
 
 - `type` : 아래 타입 중 하나
-- `issueNumber` : GitHub Issue 번호 (없으면 `#0`)
+- `issueNumber` : GitHub Issue 번호 (없으면 `공백`)
 - `short-description` : 짧은 설명 (영문 소문자 권장) + **kebab-case**
   - 예: `home`, `login-api`, `map-marker-ui`
 
@@ -25,7 +25,7 @@
 - `ci` : CI/CD 관련
 
 ### 예시
-- `init/#0-project-setup`
+- `init/project-setup`
 - `feat/#1-home`
 
 ---
@@ -36,11 +36,11 @@
 `<type> #<issueNumber>: <summary>`
 
 - `type` : `feat, chore, docs, ci, fix, refactor, hotfix, init`
-- `issueNumber` : 연결된 이슈 번호(없으면 `#0`)
+- `issueNumber` : 연결된 이슈 번호(없으면 `공백`)
 - `summary` : 한 줄 요약(명령문 형태 권장)
 
 ### 예시
-- `[init] #0: setup project structure`
+- `[init]: setup project structure`
 - `[feat] #1: add home screen UI`
 
 > 제목이 길어지면 아래처럼 본문 추가 가능  
@@ -74,7 +74,7 @@
 `[Type] #<issueNumber> <title>`
 
 - Type (PascalCase): `Feat`, `Fix`, `Hotfix`, `Refactor`, `Docs`, `Chore`, `CI`, `Init`
-- issueNumber: 연결된 이슈 번호 (없으면 `#0`)
+- issueNumber: 연결된 이슈 번호 (없으면 `공백`)
 - title: PR 요약
 
 #### PR 제목 예시

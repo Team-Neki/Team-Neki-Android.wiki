@@ -71,9 +71,9 @@
 ## PR 컨벤션
 
 ### 1) PR 제목 형식
-`[Type] #<issueNumber> <title>`
+`[type] #<issueNumber> <title>`
 
-- Type (PascalCase): `Feat`, `Fix`, `Hotfix`, `Refactor`, `Docs`, `Chore`, `CI`, `Init`
+- type : `feat`, `fix`, `hotfix`, `refactor`, `docs`, `chore`, `ci`, `init`
 - issueNumber: 연결된 이슈 번호 (없으면 `공백`)
 - title: PR 요약
 

@@ -56,16 +56,16 @@
 ### 형식
 `[Type] <title>`
 
-- Type은 아래 중 하나 (PascalCase)
-  - `Feat`, `Fix`, `Hotfix`, `Refactor`, `Docs`, `Chore`, `CI`, `Init`
+- Type은 아래 중 하나
+  - `feat`, `fix`, `hotfix`, `refactor`, `docs`, `chore`, `ci`, `init`
 
 ### 예시
-- `[Feat] 홈 화면 구현`
-- `[Refactor] 지도 마커 렌더링 구조 개선`
-- `[Docs] 컨벤션 문서 추가`
-- `[Chore] 의존성 업데이트`
-- `[CI] PR 빌드 워크플로 추가`
-- `[Init] 프로젝트 초기 세팅`
+- `[feat] 홈 화면 구현`
+- `[refactor] 지도 마커 렌더링 구조 개선`
+- `[docs] 컨벤션 문서 추가`
+- `[chore] 의존성 업데이트`
+- `[ci] PR 빌드 워크플로 추가`
+- `[init] 프로젝트 초기 세팅`
 
 ---
 
